@@ -1,0 +1,5 @@
+replicaCount: 2
+
+image:
+  repository: ghcr.io/tarunsri1983/python-service
+  tag: latest
